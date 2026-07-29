@@ -1,1 +1,3 @@
 @AGENTS.md
+
+i want you to make invation site for a engadgment for a couples i the site to be like invation its display the its should first display the an image with the invation then when click it it should display the open animation then display a page with the invatation content i have some image for an example site, the Groom is named ahmed and the bride is Haidy it will be in 2 days and 3 hours , also but a ring as a fv icon for the site and make it looks good as with, you have the site example images here in the zip file and also have a photo of the groom and the bride in the zip file inclaude in a good looking way in the site
